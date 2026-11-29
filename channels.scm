@@ -30,7 +30,7 @@
         (branch "trunk")
         ;; The revision this project is built against: scriba and
         ;; guile-dokgen, with the rest of the collection, at the same commit.
-        (commit "59d58acbd759cb7952dcbfade1045d5318c24344")
+        (commit "ce7c3b4bda7ac5a634e8e64d56b594833cb4f1a8")
         (introduction
          (make-channel-introduction
           "b0ac3f05075d7959860fc9e1db5871acddea3986"
