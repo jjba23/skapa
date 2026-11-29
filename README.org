@@ -4,8 +4,7 @@
 #+email: jjbigorra@gmail.com
 #+language: en
 
-[[https://jointhefreeworld.org/ggg/dist/scheme-guile.svg]] [[https://jointhefreeworld.org/ggg/dist/gnu-guix.svg]] [[https://jointhefreeworld.org/ggg/dist/maak.svg]]
-[[https://jointhefreeworld.org/ggg/dist/license-mit.svg]]
+[[./badges/scheme-guile.svg]] [[./badges/gnu-guix.svg]] [[./badges/maak.svg]] [[./badges/license-mit.svg]]
 
 #+attr_html: :width 160 :alt Skapa logo
 [[file:logo.svg]]
