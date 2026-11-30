@@ -20,7 +20,7 @@
 %global debug_package %{nil}
 
 Name:           skapa
-Version:        0.0.24
+Version:        0.0.25
 Release:        0
 Summary:        Project scaffolding and templating wizard in Guile Scheme
 License:        MIT
@@ -96,3 +96,5 @@ cp -r resources/. "%{buildroot}%{_datadir}/skapa/resources/"
 %{_datadir}/skapa/resources
 
 %changelog
+* Mon Nov 30 2026 Josep Bigorra <jjbigorra@gmail.com> - 0.0.25
+- The release logic is one ritual, the same in every project: `maak release' writes the copies, the notes, the commit, the tag, the push and the release on the forge.

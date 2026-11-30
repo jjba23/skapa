@@ -16,7 +16,7 @@
 
 stdenv.mkDerivation {
   pname = "skapa";
-  version = "0.0.24";
+  version = "0.0.25";
 
   src = ./.;
 

@@ -1,3 +1,9 @@
+skapa (0.0.25-1) unstable; urgency=medium
+
+  * The release logic is one ritual, the same in every project: `maak release' writes the copies, the notes, the commit, the tag, the push and the release on the forge.
+
+ -- Josep Bigorra <jjbigorra@gmail.com>  Mon, 30 Nov 2026 14:55:40 +0100
+
 skapa (0.0.24-1) unstable; urgency=medium
 
   * Wear the crystal-glass badges of ggg 2.4.0.
