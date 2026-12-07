@@ -19,7 +19,7 @@
         (name 'guix)
         (url "https://git.guix.gnu.org/guix.git")
         (branch "master")
-        (commit "ecbebf72c5f59f96aed8d18cfdd0097d7230a1e2")
+        (commit "da72b1c1c9d2f3eae955bb0e4b3edfa400da66bb")
         (introduction
          (make-channel-introduction "9edb3f66fd807b096b48283debdcddccfea34bad"
           (openpgp-fingerprint
@@ -30,7 +30,7 @@
         (branch "trunk")
         ;; The revision this project is built against: scriba and
         ;; guile-dokgen, with the rest of the collection, at the same commit.
-        (commit "bd5facf3bc6fbc3726ce3df6f599749236ae3f87")
+        (commit "70e6935f3aeb6aeb0e9c5ee7672ff36466078af1")
         (introduction
          (make-channel-introduction
           "b0ac3f05075d7959860fc9e1db5871acddea3986"
