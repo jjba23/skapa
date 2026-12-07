@@ -14,6 +14,12 @@ Nothing yet.
 
 *[Released]*
 
+** v0.0.29 (2026-12-07)
+
+*** Changed
+
+- Pin Guix master and the channel that carries jointhefreeworld 2.0.14, and commit the flake's lock file.
+
 ** v0.0.28 (2026-12-02)
 
 *** Changed
